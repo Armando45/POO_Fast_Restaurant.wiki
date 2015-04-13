@@ -1,0 +1,5 @@
+# Descrição do Projeto
+
+Este projeto consiste em um sistema voltado ao gerenciamento de um estabelecimento do ramo alimentício, visando automatizar o controle de pedidos realizados pelos clientes, de forma que os funcionários passem a utilizar o sistema que irá otimizar o gerenciamento dos pedidos.
+
+Através de smartphones, os atendentes do estabelecimento poderão realizar a anotação dos pedidos de forma rápida. A ideia é disponibilizar um cardápio virtual para o smartphone do atendente de forma que o mesmo tenha uma visão geral das opções que o cliente tem. Neste cardápio virtual o atendente poderá acrescentar vários pratos ao mesmo pedido, automatizando o processo de gerenciamento dos pedidos, uma vez que realizado o pedido, o mesmo irá ser enviado diretamente para o chefe de cozinha e também para o atendente no caixa do estabelecimento, permitindo uma rápida comunicação entre as partes do estabelecimento sem a necessidade de locomoção das mesmas.
