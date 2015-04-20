@@ -1,7 +1,5 @@
 ## Nesse caso de uso delimitaremos o contexto do sistema e atuação do usuário na compra de um produto, a otimização do processo de finalização de compra e entrega, reportar estoque, exigir senha de cliente para uma melhor segurança, balanço de estoque, total de vendas para estoque e registros futuros.
 
-3.1.	Diagrama de Casos de Uso
--Nesse Diagrama de caso de uso é mostrado passo a passo de como o usuário utilizara o aplicativo. 
 
 
 
