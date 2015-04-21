@@ -1,6 +1,6 @@
 # 3.1. Diagrama de Casos de Uso
 
-![](http://imgur.com/4SuAp87)
+![](http://imgur.com/4SuAp87.png)
 
 # 3.2. Diagrama de Classe
 
