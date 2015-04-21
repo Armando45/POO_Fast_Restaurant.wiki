@@ -1,17 +1,5 @@
 # Requisitos
 
-Nessa fase deveremos elucidar os requisitos do sistema, definindo o mínimo necessário para fazer com que o projeto possa ser utilizado por qualquer usuário.
-
-* Linguagem de programação – Java, HTML
-
-* Bando de dados – MySQL
-
-* Configurações do Ambiente Servidor – MySQL Server (Apache Tomcat)
-
-* Drivers - Driver JDBC/MySQL
-
-O programa será escrito utilizando principalmente Java para a criação de classes e seus métodos, HTML para a interação com browser, MySQL para a construção do banco de dados que irá interagir com os smartphones.
-
 2.1.	Requisitos Funcionais
 
 *	RF001: Cadastramento dos dados pessoais dos Funcionários ; 
