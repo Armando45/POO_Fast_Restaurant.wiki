@@ -6,4 +6,4 @@
 
 Nesse Diagrama de caso de uso é mostrado passo a passo de como o usuário utilizará o aplicativo.
 
-![](http://i.imgur.com/qqvPeCG.png)
+![](http://i.imgur.com/TdPLZx2.png)
