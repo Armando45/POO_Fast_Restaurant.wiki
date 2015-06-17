@@ -1,6 +1,6 @@
 # 3.1. Diagrama de Classes
 
-![](http://i.imgur.com/YeEJl9z.png)
+![](http://i.imgur.com/afjeTyt.png)
 
 # 3.2. Diagrama de Casos de Uso
 
