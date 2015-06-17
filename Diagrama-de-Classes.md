@@ -1,9 +1,9 @@
 # 3.1. Diagrama de Classes
 
-![](http://i.imgur.com/nQixSRs.png)
+![](http://i.imgur.com/YeEJl9z.png)
 
 # 3.2. Diagrama de Casos de Uso
 
 Nesse Diagrama de caso de uso é mostrado passo a passo de como o usuário utilizará o aplicativo.
 
-![](http://i.imgur.com/zCVg7E5.png)
+![](http://i.imgur.com/qCmaf6L.png)
